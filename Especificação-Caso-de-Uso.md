@@ -77,39 +77,11 @@ Frequência de Ocorrência: Pode acontecer a qualquer momento durante o horário
 
 
 
-**Maria Gabriela: Realizar Pagamento**
+**Maria Gabriela: Aceitar Ou Não Pedido**
 
-Nome do Caso de Uso: Realizar pagamento
+Nome do Caso de Uso: Aceitar ou não Pedido 
 
-Ator Principal: Cliente
-
-Stakeholders e Interesses:
-
-•	Cliente: Deseja um processo de pagamento seguro, rápido e confiável.
-•	Confeitaria: Quer receber pagamentos de forma eficiente e rastrear todas as transações.
-Pré-condições: Pedido foi realizado e confirmado no sistema.
-
-Pós-condições: O pagamento é processado com sucesso, e o sistema atualiza o status do pedido para “Pago”.
-
-Cenário de Sucesso Principal (Fluxo Básico):
-
-1.	Cliente escolhe a opção de realizar o pagamento após a confirmação do pedido.
-2.	Cliente é apresentado com opções de pagamento (cartão de crédito, débito, pagamento online, etc.).
-3.	Cliente seleciona o método de pagamento preferido.
-4.	Cliente fornece as informações necessárias para o pagamento.
-5.	Sistema valida as informações e processa o pagamento.
-6.	Cliente recebe a confirmação do pagamento bem-sucedido.
-7.	Sistema atualiza o status do pedido e gera um recibo digital.
-Extensões (ou Fluxos Alternativos):
-
-•	5a. Se o pagamento não for autorizado:
-•	5a1. Cliente é notificado da falha no pagamento.
-•	5a2. Cliente é solicitado a tentar novamente ou usar um método de pagamento alternativo.
-•	7a. Se o cliente solicitar um recibo físico:
-•	7a1. Sistema oferece a opção de imprimir um recibo no local ou envia por correio, conforme a escolha do cliente.
-Requisitos Especiais:
-
-•	Conexão segura de internet para proteger as informações do cliente.
-•	Sistema deve oferecer múltiplas formas de pagamento.
-•	Suporte para a geração de recibos digitais e físicos.
-Frequência de Ocorrência: Cada vez que um cliente conclui um pedido e opta por pagar através do sistema.
+![WhatsApp Image 2024-04-14 at 19 46 26](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/76c8dae0-c678-471d-a09b-7eb5ae224ebd)
+![WhatsApp Image 2024-04-14 at 19 46 26 (1)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/63a38952-556e-46f6-ac53-5ef29ca479ec)
+![WhatsApp Image 2024-04-14 at 19 46 26 (2)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/44ab30e3-6fd3-40fd-8176-196a461b1b14)
+![WhatsApp Image 2024-04-14 at 19 46 26 (3)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/d0dfeeb7-0067-48b8-addf-d668c4e88b04)
