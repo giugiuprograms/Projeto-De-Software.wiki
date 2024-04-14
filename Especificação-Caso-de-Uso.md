@@ -40,7 +40,7 @@ Requisitos Especiais:
 Frequência de Ocorrência: Frequentemente, sempre que um cliente deseja fazer um pedido.
 
 
-**Maria Gabriela: Preparar Pedido**
+**Raphaela Polonis: Preparar Pedido**
 
 Nome do Caso de Uso: Preparar pedido
 
@@ -77,7 +77,7 @@ Frequência de Ocorrência: Pode acontecer a qualquer momento durante o horário
 
 
 
-**Raphaela Polonis: Realizar Pagamento**
+**Maria Gabriela: Realizar Pagamento**
 
 Nome do Caso de Uso: Realizar pagamento
 
