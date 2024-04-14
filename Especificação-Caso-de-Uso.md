@@ -1,4 +1,4 @@
-**Realizar Pedido**
+**Giulia Araki: Realizar Pedido**
 
 Nome do Caso de Uso: Realizar pedido
 
@@ -40,7 +40,7 @@ Requisitos Especiais:
 Frequência de Ocorrência: Frequentemente, sempre que um cliente deseja fazer um pedido.
 
 
-**Preparar Pedido**
+**Maria Gabriela: Preparar Pedido**
 
 Nome do Caso de Uso: Preparar pedido
 
@@ -77,7 +77,7 @@ Frequência de Ocorrência: Pode acontecer a qualquer momento durante o horário
 
 
 
-**Realizar Pagamento**
+**Raphaela Polonis: Realizar Pagamento**
 
 Nome do Caso de Uso: Realizar pagamento
 
