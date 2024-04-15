@@ -1,8 +1,4 @@
-Giulia Araki Rossini 10408954
-Maria Gabriela de Barros 10409037
-Raphaela Polonis 10408843
-
-MINICURRÍCULOS
+**MINICURRÍCULOS**
 
 **Giulia Araki**, sou uma jovem de 22 anos, me encontro atualmente matriculada no curso de graduação em Ciência da Computação. Estou em constante busca por oportunidades que me permitam desenvolver e aprimorar minhas habilidades nesta área em rápida evolução. Me caracterizo por minha natureza expressiva e dinâmica, demonstro uma vontade genuína de absorver conhecimento e estou sempre aberta a novas experiências e desafios que possam enriquecer meu percurso acadêmico e profissional;
 
