@@ -7,6 +7,7 @@
 **Stakeholders e Interesses**:
 
 •	Cliente: Quer uma maneira fácil e intuitiva de selecionar itens do menu, especificar detalhes do pedido e enviar o pedido à confeitaria.
+
 •	Confeiteiro: Interessado em receber pedidos claros e completos para eficiência na preparação.
 
 **Pré-condições**: Cliente está autenticado e tem acesso ao menu no sistema.
@@ -70,7 +71,9 @@
 **Stakeholders e Interesses**:
 
 •	Confeiteiro: Quer uma interface clara para saber quais pedidos precisam ser preparados, instruções detalhadas para a preparação e um meio eficiente de notificar a conclusão.
+
 •	Cliente: Deseja que o pedido seja preparado corretamente e no tempo prometido.
+
 **Pré-condições**: Pedido confirmado e aceito no sistema.
 
 **Pós-condições**: Pedido preparado e pronto para ser entregue ou para retirada pelo cliente.
