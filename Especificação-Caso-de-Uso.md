@@ -51,10 +51,14 @@
 **Requisitos Especiais**:
 
 •	Interface de usuário amigável para seleção e revisão de itens do menu.
+
 •	Sistema deve fornecer feedback imediato sobre a disponibilidade dos itens.
+
 •	Opções para salvamento de pedidos frequentes para uso futuro.
 
 **Frequência de Ocorrência**: Frequentemente, sempre que um cliente deseja fazer um pedido. 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 **Raphaela Polonis: Preparar Pedido**
@@ -79,6 +83,7 @@
 4.	O confeiteiro segue as instruções de preparo.
 5.	O pedido é finalizado.
 6.	O confeiteiro marca o pedido como “pronto” no sistema.
+
 **Extensões (ou Fluxos Alternativos)**:
 
 •	2a. Se os ingredientes necessários estão em falta:
@@ -90,13 +95,16 @@
 •	4a. Se ocorrer um erro no preparo:
 
 •	4a1. O confeiteiro começa novamente o preparo do item afetado.
+
 **Requisitos Especiais**:
 
 •	O sistema deve atualizar em tempo real a lista de pedidos a serem preparados.
+
 •	O sistema deve fornecer opções para que o confeiteiro notifique problemas durante o preparo.
+
 **Frequência de Ocorrência**: Pode acontecer a qualquer momento durante o horário de funcionamento da confeitaria.
 
-
+------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Maria Gabriela: Aceitar Ou Não Pedido**
 
