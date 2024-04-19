@@ -23,11 +23,10 @@
 5.	Cliente adiciona detalhes específicos para cada item, como quantidade e preferências especiais.
 6.	Sistema atualiza o pedido com os detalhes fornecidos.
 7.	Cliente revê o pedido e verifica os itens e os detalhes.
-8.	Cliente fornece informações de entrega ou opta pela retirada no local.
-9.	Sistema registra as informações de entrega.
+8.	Cliente é informado o endereço para retirada.
 10.	Cliente confirma e envia o pedido.
 11.	Sistema registra o pedido e gera um recibo com o tempo estimado de preparo.
-12.	Cliente recebe a confirmação do pedido e o tempo estimado de entrega ou retirada.
+12.	Cliente recebe a confirmação do pedido e o tempo estimado de retirada.
 
 **Extensões (ou Fluxos Alternativos)**:
 
@@ -76,7 +75,7 @@
 
 **Pré-condições**: Pedido confirmado e aceito no sistema.
 
-**Pós-condições**: Pedido preparado e pronto para ser entregue ou para retirada pelo cliente.
+**Pós-condições**: Pedido preparado e pronto para retirada pelo cliente.
 
 **Cenário de Sucesso Principal (Fluxo Básico)**:
 
