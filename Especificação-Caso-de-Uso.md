@@ -108,9 +108,9 @@
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Maria Gabriela: Aceitar Ou Não Pedido**
+**Maria Gabriela: Avaliar Pedido**
 
-**Nome do Caso de Uso**: Aceitar ou não Pedido 
+**Nome do Caso de Uso**: avaliar Pedido
 
 ![WhatsApp Image 2024-04-14 at 19 46 26](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/76c8dae0-c678-471d-a09b-7eb5ae224ebd)
 ![WhatsApp Image 2024-04-14 at 19 46 26 (1)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/63a38952-556e-46f6-ac53-5ef29ca479ec)
