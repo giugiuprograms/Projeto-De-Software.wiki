@@ -63,48 +63,9 @@
 
 **Raphaela Polonis: Preparar Pedido**
 
-**Nome do Caso de Uso**: Preparar pedido
-
-**Ator Principal**: Confeiteiro
-
-**Stakeholders e Interesses**:
-
-•	Confeiteiro: Quer uma interface clara para saber quais pedidos precisam ser preparados, instruções detalhadas para a preparação e um meio eficiente de notificar a conclusão.
-
-•	Cliente: Deseja que o pedido seja preparado corretamente e no tempo prometido.
-
-**Pré-condições**: Pedido confirmado e aceito no sistema.
-
-**Pós-condições**: Pedido preparado e pronto para retirada pelo cliente.
-
-**Cenário de Sucesso Principal (Fluxo Básico)**:
-
-1.	O sistema notifica o confeiteiro de um novo pedido.
-2.	O confeiteiro consulta os detalhes do pedido.
-3.	O confeiteiro reúne os ingredientes necessários.
-4.	O confeiteiro segue as instruções de preparo.
-5.	O pedido é finalizado.
-6.	O confeiteiro marca o pedido como “pronto” no sistema.
-
-**Extensões (ou Fluxos Alternativos)**:
-
-•	2a. Se os ingredientes necessários estão em falta:
-
-•	2a1. O confeiteiro notifica a necessidade de reposição.
-
-•	2a2. O pedido é pausado até que os ingredientes estejam disponíveis.
-
-•	4a. Se ocorrer um erro no preparo:
-
-•	4a1. O confeiteiro começa novamente o preparo do item afetado.
-
-**Requisitos Especiais**:
-
-•	O sistema deve atualizar em tempo real a lista de pedidos a serem preparados.
-
-•	O sistema deve fornecer opções para que o confeiteiro notifique problemas durante o preparo.
-
-**Frequência de Ocorrência**: Pode acontecer a qualquer momento durante o horário de funcionamento da confeitaria.
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/8380b05d-e37f-495a-904b-77161e68e378)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/0fab6175-773a-4015-a38a-10fa5074729d)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/35af2db1-cc83-4a88-9350-5f24507e084b)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
