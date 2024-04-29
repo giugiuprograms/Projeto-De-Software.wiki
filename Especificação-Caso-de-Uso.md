@@ -61,7 +61,7 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-**Raphaela Polonis: Preparar Pedido**
+**Raphaela Polonis: Gerenciar Fila de Pedidos**
 
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/809f2f6b-1872-4703-b5f6-8b1fb099fb0a)
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/5c230326-aef2-4c74-907f-591b7efbfeec)
