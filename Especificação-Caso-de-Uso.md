@@ -63,9 +63,12 @@
 
 **Raphaela Polonis: Preparar Pedido**
 
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/8380b05d-e37f-495a-904b-77161e68e378)
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/0fab6175-773a-4015-a38a-10fa5074729d)
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/35af2db1-cc83-4a88-9350-5f24507e084b)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/809f2f6b-1872-4703-b5f6-8b1fb099fb0a)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/5c230326-aef2-4c74-907f-591b7efbfeec)
+Extensões (ou Fluxos Alternativos):
+
+Nenhuma extensão necessária se o sistema previamente valida o estoque antes de adicionar pedidos à fila de preparo.
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/f38eaeb8-bd1b-4f7d-9880-cdaae4a1be8a)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
