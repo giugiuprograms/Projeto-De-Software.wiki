@@ -67,7 +67,8 @@
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/5c230326-aef2-4c74-907f-591b7efbfeec)
 Extensões (ou Fluxos Alternativos):
 
-Nenhuma extensão necessária se o sistema previamente valida o estoque antes de adicionar pedidos à fila de preparo.
+Nenhuma extensão necessária pois o sistema previamente valida o estoque antes de adicionar pedidos à fila de preparo.
+
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/f38eaeb8-bd1b-4f7d-9880-cdaae4a1be8a)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
