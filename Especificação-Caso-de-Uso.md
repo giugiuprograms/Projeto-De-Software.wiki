@@ -6,57 +6,57 @@
 
 **Stakeholders e Interesses**:
 
-•	Cliente: Quer uma maneira fácil e intuitiva de selecionar itens do menu, especificar detalhes do pedido e enviar o pedido à confeitaria.
+• Cliente: Quer uma maneira fácil e intuitiva de selecionar itens do menu, especificar detalhes do pedido e enviar o pedido à confeitaria.
 
-•	Confeiteiro: Interessado em receber pedidos claros e completos para eficiência na preparação.
+• Confeiteiro: Interessado em receber pedidos claros e completos para eficiência na preparação.
 
 **Pré-condições**: Cliente está autenticado e tem acesso ao menu no sistema.
 
-**Pós-condições**: Pedido é registrado no sistema e enviado para a equipe de confeitaria.
+**Pós-condições**: Pedido é registrado no sistema, enviado para a equipe de confeitaria e está pronto para entrega ou retirada.
 
 **Cenário de Sucesso Principal (Fluxo Básico)**:
 
-1.	Cliente inicia uma nova sessão de pedido no sistema.
-2.	Sistema apresenta o menu para o cliente.
-3.	Cliente navega pelo menu e seleciona itens desejados.
-4.	Sistema adiciona os itens selecionados ao pedido.
-5.	Cliente adiciona detalhes específicos para cada item, como quantidade e preferências especiais.
-6.	Sistema atualiza o pedido com os detalhes fornecidos.
-7.	Cliente revê o pedido e verifica os itens e os detalhes.
-8.	Cliente é informado o endereço para retirada.
-10.	Cliente confirma e envia o pedido.
-11.	Sistema registra o pedido e gera um recibo com o tempo estimado de preparo.
-12.	Cliente recebe a confirmação do pedido e o tempo estimado de retirada.
+1. Cliente inicia uma nova sessão de pedido no sistema.
+2. Sistema apresenta o menu para o cliente.
+3. Cliente navega pelo menu e seleciona itens desejados.
+4. Sistema adiciona os itens selecionados ao pedido.
+5. Cliente adiciona detalhes específicos para cada item, como quantidade e preferências especiais.
+6. Sistema atualiza o pedido com os detalhes fornecidos.
+7. Cliente revê o pedido e verifica os itens e os detalhes.
+8. Cliente é informado o endereço para retirada.
+9. Cliente confirma e envia o pedido.
+10. Sistema registra o pedido e gera um recibo com o tempo estimado de preparo.
+11. Cliente recebe a confirmação do pedido e o tempo estimado de retirada.
 
-**Extensões (ou Fluxos Alternativos)**:
+**Fluxos Alternativos**:
 
-•	3a. Se o cliente escolher um item que requer seleções adicionais (como sabor ou cobertura):
+• Fluxo Alternativo 1 - Seleção de Item Especial:
 
-•	3a1. O sistema apresenta as opções disponíveis para o cliente escolher.
+    - Condição: Cliente escolhe um item que requer seleções adicionais (como sabor ou cobertura).
+    - 3a1. O sistema apresenta as opções disponíveis para o cliente escolher.
 
-•	7a. Se o cliente desejar modificar o pedido antes da finalização:
+• Fluxo Alternativo 2 - Modificação do Pedido:
 
-•	7a1. Cliente volta aos itens do menu e faz as alterações desejadas.
+    - Condição: Cliente deseja modificar o pedido antes da finalização.
+    - 7a1. Cliente volta aos itens do menu e faz as alterações desejadas.
+    - 7a2. Sistema atualiza o pedido com as alterações.
 
-•	7a2. Sistema atualiza o pedido com as alterações.
+• Fluxo Alternativo 3 - Pagamento Antecipado:
 
-•	10a. Se o pagamento for necessário antes da preparação:
-
-•	10a1. Cliente é direcionado para a página de pagamento.
-
-•	10a2. Cliente realiza o pagamento.
-
-•	10a3. Sistema confirma o pagamento e procede com o pedido.
+    - Condição: Pagamento é necessário antes da preparação.
+    - 10a1. Cliente é direcionado para a página de pagamento.
+    - 10a2. Cliente realiza o pagamento.
+    - 10a3. Sistema confirma o pagamento e procede com o pedido.
 
 **Requisitos Especiais**:
 
-•	Interface de usuário amigável para seleção e revisão de itens do menu.
+• Interface de usuário amigável para seleção e revisão de itens do menu.
 
-•	Sistema deve fornecer feedback imediato sobre a disponibilidade dos itens.
+• Sistema deve fornecer feedback imediato sobre a disponibilidade dos itens.
 
-•	Opções para salvamento de pedidos frequentes para uso futuro.
+• Opções para salvamento de pedidos frequentes para uso futuro.
 
-**Frequência de Ocorrência**: Frequentemente, sempre que um cliente deseja fazer um pedido. 
+**Frequência de Ocorrência**: Frequentemente, sempre que um cliente deseja fazer um pedido.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
