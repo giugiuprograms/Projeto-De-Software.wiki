@@ -76,8 +76,26 @@ Nenhuma extensão necessária pois o sistema previamente valida o estoque antes 
 **Maria Gabriela: Avaliar Pedido**
 
 **Nome do Caso de Uso**: avaliar Pedido
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/fa42b9e2-bd8c-46a5-928b-b253f5e41e34)
 
-![WhatsApp Image 2024-04-14 at 19 46 26](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/76c8dae0-c678-471d-a09b-7eb5ae224ebd)
-![WhatsApp Image 2024-04-14 at 19 46 26 (1)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/63a38952-556e-46f6-ac53-5ef29ca479ec)
-![WhatsApp Image 2024-04-14 at 19 46 26 (2)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/44ab30e3-6fd3-40fd-8176-196a461b1b14)
-![WhatsApp Image 2024-04-14 at 19 46 26 (3)](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/d0dfeeb7-0067-48b8-addf-d668c4e88b04)
+
+**Regras de Negócio**
+RN1: Pedidos só podem ser aceitos se a confeiteira tiver os recursos e habilidades necessárias para executar o pedido dentro dos padrões de qualidade da confeitaria.
+RN2: A avaliação do pedido deve ser concluída dentro de um prazo de 24 horas após o recebimento do pedido.
+
+**Pré-condições**
+
+Pedido foi realizado pelo cliente e enviado ao sistema.
+
+**Pós-condição**
+O pedido é classificado como 'viável' ou 'inviável' com uma explicação detalhada caso seja inviável.
+Pontos de Inclusão
+
+UC002: Aceitar ou Não Pedido (caso o pedido seja considerado viável).
+Pontos de Extensão
+
+UC003: Notificar Cliente em caso de rejeição do pedido.
+
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/af73adeb-efb4-4f5a-b9dd-4f2312e14d22)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/91eb01ea-f246-48d5-8655-18fcb4c56922)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/ba5ada71-5327-4455-bd5d-2464beaa965d)
