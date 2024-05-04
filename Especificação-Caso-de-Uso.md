@@ -76,26 +76,25 @@ Nenhuma extensão necessária pois o sistema previamente valida o estoque antes 
 ## Maria Gabriela: Cancelar Pedido
 
 **Nome do Caso de Uso**: Cancelar Pedido
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/fa42b9e2-bd8c-46a5-928b-b253f5e41e34)
-
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/cc27833f-410e-4faa-8c50-7f009e697cf1)
 
 **Regras de Negócio**
-RN1: Pedidos só podem ser aceitos se a confeiteira tiver os recursos e habilidades necessárias para executar o pedido dentro dos padrões de qualidade da confeitaria.
-RN2: A avaliação do pedido deve ser concluída dentro de um prazo de 24 horas após o recebimento do pedido.
+
+RN1: Pedidos só podem ser cancelados se ainda não estiverem em processo de preparo.
+RN2: Pedidos pagos online devem ter o reembolso processado imediatamente após o cancelamento.
+RN3: Cancelamentos devem ser registrados no sistema com o motivo fornecido pelo cliente.
 
 **Pré-condições**
-
-Pedido foi realizado pelo cliente e enviado ao sistema.
-
+O pedido foi realizado pelo cliente e registrado no sistema.
+O pedido ainda não entrou em processo de preparo.
 **Pós-condição**
-O pedido é classificado como 'viável' ou 'inviável' com uma explicação detalhada caso seja inviável.
+O pedido é cancelado com sucesso no sistema, e o cliente é notificado sobre o cancelamento.
+O reembolso é processado se aplicável.
 Pontos de Inclusão
 
-UC002: Aceitar ou Não Pedido (caso o pedido seja considerado viável).
+UC007: Processar Reembolso (caso o pagamento tenha sido realizado online).
 Pontos de Extensão
 
-UC003: Notificar Cliente em caso de rejeição do pedido.
-
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/af73adeb-efb4-4f5a-b9dd-4f2312e14d22)
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/91eb01ea-f246-48d5-8655-18fcb4c56922)
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/ba5ada71-5327-4455-bd5d-2464beaa965d)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/61feb634-8d51-4b8e-ac68-d1efc5c9d9f2)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/32eb2cea-0e2b-439d-8d9e-a1c4971f9e4a)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/9d5519ff-0196-46dc-b953-d67698c67091)
