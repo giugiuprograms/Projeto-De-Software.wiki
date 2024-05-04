@@ -1,6 +1,6 @@
-**RESUMO DA PROPOSTA DE TEMA**
+# RESUMO DA PROPOSTA DE TEMA
 
-*ConfeiTech: Software de Gestão para Confeitarias*
+### ConfeiTech: Software de Gestão para Confeitarias
 
 
 O ConfeiTech é uma solução de software abrangente projetada especificamente para atender às necessidades operacionais e de gestão de confeitarias. Ele oferece funcionalidades para gerenciar pedidos, controlar estoques, automatizar processos e analisar dados, proporcionando eficiência, organização e crescimento para o negócio.
