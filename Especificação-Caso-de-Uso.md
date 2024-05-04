@@ -1,4 +1,4 @@
-**Giulia Araki: Realizar Pedido**
+### Giulia Araki: Realizar Pedido
 
 **Nome do Caso de Uso**: Realizar pedido
 
@@ -61,7 +61,7 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-**Raphaela Polonis: Gerenciar Fila de Pedidos**
+### Raphaela Polonis: Gerenciar Fila de Pedidos
 
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/809f2f6b-1872-4703-b5f6-8b1fb099fb0a)
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/5c230326-aef2-4c74-907f-591b7efbfeec)
@@ -73,7 +73,7 @@ Nenhuma extensão necessária pois o sistema previamente valida o estoque antes 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Maria Gabriela: Avaliar Pedido**
+### Maria Gabriela: Avaliar Pedido
 
 **Nome do Caso de Uso**: avaliar Pedido
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/fa42b9e2-bd8c-46a5-928b-b253f5e41e34)
