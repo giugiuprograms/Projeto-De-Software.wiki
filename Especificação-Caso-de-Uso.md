@@ -73,9 +73,9 @@ Nenhuma extensão necessária pois o sistema previamente valida o estoque antes 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Maria Gabriela: Avaliar Pedido
+## Maria Gabriela: Cancelar Pedido
 
-**Nome do Caso de Uso**: avaliar Pedido
+**Nome do Caso de Uso**: Cancelar Pedido
 ![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/fa42b9e2-bd8c-46a5-928b-b253f5e41e34)
 
 
