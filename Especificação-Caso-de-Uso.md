@@ -63,13 +63,15 @@
 
 ## Raphaela Polonis: Gerenciar Fila de Pedidos
 
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/809f2f6b-1872-4703-b5f6-8b1fb099fb0a)
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/5c230326-aef2-4c74-907f-591b7efbfeec)
-Extensões (ou Fluxos Alternativos):
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/e78c5afa-cdec-4f94-a220-6a09b19241e0)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/226df3fd-5fac-44aa-8909-9e7ab02dabc2)
+**Extensões (ou Fluxos Alternativos):**
 
-Nenhuma extensão necessária pois o sistema previamente valida o estoque antes de adicionar pedidos à fila de preparo.
+- **3a. Estoque insuficiente:** Se o estoque verificado pelo confeiteiro é insuficiente para o preparo do pedido:
+  - 3a1. O confeiteiro notifica o sistema sobre a insuficiência.
+  - 3a2. O sistema atualiza a fila de pedidos, removendo ou pausando o pedido até que o estoque seja reabastecido.
 
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314410/f38eaeb8-bd1b-4f7d-9880-cdaae4a1be8a)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/5b93bfa7-1119-4f78-8087-44edebdd6b06)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
