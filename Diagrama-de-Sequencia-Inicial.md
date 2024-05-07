@@ -16,3 +16,5 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### RAPHAELA POLONIS: Gerenciar Fila de Pedidos
+
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/17831d1d-8e35-49a9-ab84-89ce705efe8b)
