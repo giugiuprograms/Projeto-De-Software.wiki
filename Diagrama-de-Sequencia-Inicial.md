@@ -1,7 +1,8 @@
 # Diagramas de Sequencia
 
 ### MARIA GABRIELA: Cancelar Pedido
-![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/0a6f3932-bb8a-4cce-9cc6-4361a9fcbf49)
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/163314094/ddd4e958-5b2c-4e5a-8b53-38f16dcd181e)
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
