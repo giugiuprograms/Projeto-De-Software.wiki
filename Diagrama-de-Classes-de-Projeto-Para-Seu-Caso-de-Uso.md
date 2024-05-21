@@ -1,4 +1,6 @@
 ## GIULIA ARAKI : Realizar Pedido
+![image](https://github.com/giugiuprograms/Projeto-De-Software/assets/125514650/184370c3-b6d4-4775-9780-a8f9df02b303)
+
 
 
 
